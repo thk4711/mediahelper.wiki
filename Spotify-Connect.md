@@ -12,7 +12,7 @@ echo 'deb https://dtcooper.github.io/raspotify jessie main' | sudo tee /etc/apt/
 apt update
 apt-get -y install raspotify
 ```
-### Configure librespot
+### Configure raspotify
 Edit the file /etc/default/raspotify . Change the lines to your needs. Make sure that the part --device hw:1,0 is pointing to your I2S sound card.
 ```
 DEVICE_NAME="raspi3a"
