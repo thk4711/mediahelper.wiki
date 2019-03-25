@@ -1,23 +1,32 @@
 If you are planning to use the spotify connect service you have to do the following:
 
-### Install Software
-* Add the raspotify repo to debian
+In order to use this you need a paid premium account at spotify.
+
+### Add the raspotify repo to debian
 ```
 curl -sSL https://dtcooper.github.io/raspotify/key.asc | sudo apt-key add -v -
 echo 'deb https://dtcooper.github.io/raspotify jessie main' | sudo tee /etc/apt/sources.list.d/raspotify.list
 ```
-* Install raspotify software
+### Install raspotify software
 ```
 apt update
 apt-get -y install raspotify
 ```
-* Install spotipy python module
+### Configure librespot
+Edit the file /etc/default/raspotify . Change the lines to your needs. Make sure that the part --device hw:1,0 is pointing to your I2S sound card.
+```
+DEVICE_NAME="raspi3a"
+BITRATE="320"
+OPTIONS="--device hw:1,0"
+VOLUME_ARGS="--linear-volume --initial-volume=100"
+```
+### Install spotipy python module
 ```
 git clone https://github.com/plamere/spotipy
 cd spotipy/
 python3 setup.py install
 ```
-* Get an app key from spotify
+### Get an app key from spotify
 In order to talk to spotify you need to register at the spotify developer web side.
   - Go to https://developer.spotify.com/my-applications/#!/applications/create
   - Fill the form. Set Redirect URIs to https://google.com/ and other fields to values of your choice.
