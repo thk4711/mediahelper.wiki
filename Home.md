@@ -1,0 +1,1 @@
+Mediahelper is a project focused on turning a Raspberry Pi into an audio system. It is can be used with many of audio sources and does support a wide variety of hardware. This support is achieved using a plugin system.
