@@ -12,3 +12,7 @@ http://st03.dlf.de/dlf/03/128/mp3/stream.mp3
 #EXTINF:-1,Bayern 3
 http://br-br3-live.cast.addradio.de/br/br3/live/mp3/128/stream.mp3
 ```
+* Load playlist
+```
+mpc load radio
+```
