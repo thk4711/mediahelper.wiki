@@ -3,7 +3,7 @@ Since the build in sound card in a Raspberry pi does offer only a very limited s
 
 Most of the components are readily available and do not require a lot of soldering. In my example hardware implementation here I am using a custom circuit bord for the switching of the I2S signal of the raspberry, the USB sound card, the line in board and the SPDIF input. If you are not interested in anything other that raspberry based services - you do not need this board. There are also I2S switch boards available which do not come as a raspberry pi hat but which would work as well.
 
-To make the main program independent of the plugins - we use a dummy sound card in alsa. This dummy device is controlled by the some services (like airplay) or the WEB UI. The configuration is always the same. Whenever a control of the dummy device is changed the output plugins are called to do the changes at the actual hardware. So you can do basically whatever you want in your plugin.
+To make the main program independent of the plugins - we use a dummy sound card in alsa. This dummy device is controlled by some services (like airplay) or the WEB UI. The configuration is always the same. Whenever a control of the dummy device is changed the output plugins are called to do the changes at the actual hardware. So you can do basically whatever you want in your plugin.
 
 ### Setting up dummy sound card
 ```
@@ -42,4 +42,4 @@ card 1: IQaudIODAC [IQaudIODAC], device 0: IQaudIO DAC HiFi pcm512x-hifi-0 []
   Subdevices: 0/1
   Subdevice #0: subdevice #0
 ``` 
-The dummy card should be displayed as dcard 0 and your I2S card as card 1 . 
+The dummy card should be displayed as card 0 and your I2S card as card 1 . 
