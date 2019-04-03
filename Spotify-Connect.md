@@ -35,4 +35,11 @@ In order to talk to spotify you need to register at the spotify developer web si
   - Copy this URL to a browser and you will be redirected to another URL. 
   - Copy the redirected URL from you address bar in the browser to the terminal window and press enter. 
 
-Now it should work.
+### Configure the plugin
+Create the plugin.conf file in the librespot plugin directory with the example provided and the data you got from spotify.
+```
+SPOTIPY_CLIENT_ID     = < your client ID >
+SPOTIPY_CLIENT_SECRET = < your client secret >
+SPOTIPY_REDIRECT_URI  = https://google.com/
+spotify_username      = < your spotify user name >
+``` 
