@@ -13,8 +13,9 @@ make install
 ### Configure shairport
 
 The nesesarry configuration has to be done in the file /etc/shairport-sync.conf
-* alsa audio output has to be pointing to i2s sound device - mixer to dummy device
+* alsa audio backend has to be pointing to i2s sound device - mixer to dummy device
 ```
+alsa =
 {
         output_device = "hw:1,0"; //i2s sound card
         mixer_control_name = "Master"; //mixer name of volume control of dummy device
@@ -23,8 +24,8 @@ The nesesarry configuration has to be done in the file /etc/shairport-sync.conf
 
 ```
 * How to deal with metadata, including artwork
-metadata =
 ```
+metadata =
 {
         enabled = "yes"; // enables metadata
         include_cover_art = "yes"; // cover art is also sent
