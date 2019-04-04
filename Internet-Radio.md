@@ -31,4 +31,4 @@ http://br-br3-live.cast.addradio.de/br/br3/live/mp3/128/stream.mp3
 mpc load radio
 ```
 ### Station logos
-If you want station logos for your internet radio stations you have to put them in the images/logos directory. The naming convention is that you have to name the images like 0.png, 1.png, 2.png ... in the same order like the stations in your m2u playlist file.
+If you want logos for your internet radio stations, you have to put them in the images/logos directory. The naming convention is that you have to name the images like 0.png, 1.png, 2.png ... in the same order like the stations in your m2u playlist file.
